@@ -32,7 +32,7 @@ app.post("/api/chat", async (req, res) => {
       },
       {
         headers: {
-          Authorization: `Bearer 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`,
+          Authorization :`Bearee ${process.env.OPENROUTER_API_KEY}`
           "Content-Type": "application/json",
             "HTTP-Referer": "http://localhost:5173",  // your frontend URL
             "X-Title": "My AI App" 
